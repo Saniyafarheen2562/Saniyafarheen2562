@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Saniya Farheen 👋
 
-<!--
-**Saniyafarheen2562/Saniyafarheen2562** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student
 
-Here are some ideas to get you started:
+🤖 Interested in:
+- Embedded Systems
+- Robotics
+- Autonomous Vehicles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+- C/C++
+- Python
+- Arduino
+- Git & GitHub
+
+🚀 My Goal:
+To build intelligent robotic and autonomous systems.
+
+📫 Contact:
+md.saniyafarheen2007@gmail.com
